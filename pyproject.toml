@@ -37,7 +37,7 @@ dependencies = [
     "more-itertools>=9.0.0",
     "numpy==1.24.*",
     "parse==1.19.*",
-    "pint==0.22",
+    "pint==0.26.2",
     "scikit-image==0.20.*",
     "classes==0.4.*",
     "iteround>=1.0.3",
